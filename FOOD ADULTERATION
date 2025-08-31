@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Adulteration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        
+        h1 {
+            color: #00698f;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .section {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Food Adulteration: A Growing Concern</h1>
+        
+        <div class="section">
+            <h2>What is Food Adulteration?</h2>
+            <p>Food adulteration is the process of adding or mixing inferior or harmful substances to food products to increase their quantity or appearance.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Types of Food Adulteration</h2>
+            <ul>
+                <li>Intentional adulteration</li>
+                <li>Unintentional adulteration</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Common Adulterants</h2>
+            <ul>
+                <li>Artificial colors</li>
+                <li>Preservatives</li>
+                <li>Melamine</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Effects of Food Adulteration</h2>
+            <ul>
+                <li>Health problems</li>
+                <li>Economic impact</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
